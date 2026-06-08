@@ -12,4 +12,4 @@
 | Recall    | 93.1%  |
 | F1-score  | 92.6%  |
 
-**Open notebook 👇**
+**Open notebook **
